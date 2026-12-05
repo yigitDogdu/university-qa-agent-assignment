@@ -1,0 +1,252 @@
+[
+  {
+    "id": "faculty_01",
+    "type": "faculty",
+    "name": "Avery Chen",
+    "department": "Computer Science",
+    "title": "Assistant Professor",
+    "research_area": "machine learning",
+    "email": "avery.chen@northbridge.edu"
+  },
+  {
+    "id": "faculty_02",
+    "type": "faculty",
+    "name": "Noor Singh",
+    "department": "Biology",
+    "title": "Associate Professor",
+    "research_area": "ecology",
+    "email": "noor.singh@northbridge.edu"
+  },
+  {
+    "id": "faculty_03",
+    "type": "faculty",
+    "name": "Jordan Okafor",
+    "department": "Physics",
+    "title": "Professor",
+    "research_area": "quantum materials",
+    "email": "jordan.okafor@northbridge.edu"
+  },
+  {
+    "id": "faculty_04",
+    "type": "faculty",
+    "name": "Mina Okafor",
+    "department": "Economics",
+    "title": "Assistant Professor",
+    "research_area": "public policy",
+    "email": "mina.okafor@northbridge.edu"
+  },
+  {
+    "id": "faculty_05",
+    "type": "faculty",
+    "name": "Elias Kim",
+    "department": "History",
+    "title": "Associate Professor",
+    "research_area": "medieval trade",
+    "email": "elias.kim@northbridge.edu"
+  },
+  {
+    "id": "faculty_06",
+    "type": "faculty",
+    "name": "Priya Chen",
+    "department": "Computer Science",
+    "title": "Professor",
+    "research_area": "data systems",
+    "email": "priya.chen@northbridge.edu"
+  },
+  {
+    "id": "faculty_07",
+    "type": "faculty",
+    "name": "Sam Singh",
+    "department": "Biology",
+    "title": "Assistant Professor",
+    "research_area": "genomics",
+    "email": "sam.singh@northbridge.edu"
+  },
+  {
+    "id": "faculty_08",
+    "type": "faculty",
+    "name": "Leila Morgan",
+    "department": "Physics",
+    "title": "Associate Professor",
+    "research_area": "astronomy",
+    "email": "leila.morgan@northbridge.edu"
+  },
+  {
+    "id": "faculty_09",
+    "type": "faculty",
+    "name": "Theo Chen",
+    "department": "Economics",
+    "title": "Professor",
+    "research_area": "behavioral economics",
+    "email": "theo.chen@northbridge.edu"
+  },
+  {
+    "id": "faculty_10",
+    "type": "faculty",
+    "name": "Zara Singh",
+    "department": "History",
+    "title": "Assistant Professor",
+    "research_area": "digital archives",
+    "email": "zara.singh@northbridge.edu"
+  },
+  {
+    "id": "course_01",
+    "type": "course",
+    "code": "CO210",
+    "title": "Machine Learning",
+    "department": "Computer Science",
+    "instructor_id": "faculty_01",
+    "instructor": "Avery Chen",
+    "credits": 3,
+    "description": "An undergraduate course introducing machine learning concepts and methods."
+  },
+  {
+    "id": "course_02",
+    "type": "course",
+    "code": "BI211",
+    "title": "Ecology",
+    "department": "Biology",
+    "instructor_id": "faculty_02",
+    "instructor": "Noor Singh",
+    "credits": 4,
+    "description": "An undergraduate course introducing ecology concepts and methods."
+  },
+  {
+    "id": "course_03",
+    "type": "course",
+    "code": "PH212",
+    "title": "Quantum Materials",
+    "department": "Physics",
+    "instructor_id": "faculty_03",
+    "instructor": "Jordan Okafor",
+    "credits": 3,
+    "description": "An undergraduate course introducing quantum materials concepts and methods."
+  },
+  {
+    "id": "course_04",
+    "type": "course",
+    "code": "EC213",
+    "title": "Public Policy",
+    "department": "Economics",
+    "instructor_id": "faculty_04",
+    "instructor": "Mina Okafor",
+    "credits": 4,
+    "description": "An undergraduate course introducing public policy concepts and methods."
+  },
+  {
+    "id": "course_05",
+    "type": "course",
+    "code": "HI214",
+    "title": "Medieval Trade",
+    "department": "History",
+    "instructor_id": "faculty_05",
+    "instructor": "Elias Kim",
+    "credits": 3,
+    "description": "An undergraduate course introducing medieval trade concepts and methods."
+  },
+  {
+    "id": "course_06",
+    "type": "course",
+    "code": "CO215",
+    "title": "Data Systems",
+    "department": "Computer Science",
+    "instructor_id": "faculty_06",
+    "instructor": "Priya Chen",
+    "credits": 4,
+    "description": "An undergraduate course introducing data systems concepts and methods."
+  },
+  {
+    "id": "course_07",
+    "type": "course",
+    "code": "BI216",
+    "title": "Genomics",
+    "department": "Biology",
+    "instructor_id": "faculty_07",
+    "instructor": "Sam Singh",
+    "credits": 3,
+    "description": "An undergraduate course introducing genomics concepts and methods."
+  },
+  {
+    "id": "course_08",
+    "type": "course",
+    "code": "PH217",
+    "title": "Astronomy",
+    "department": "Physics",
+    "instructor_id": "faculty_08",
+    "instructor": "Leila Morgan",
+    "credits": 4,
+    "description": "An undergraduate course introducing astronomy concepts and methods."
+  },
+  {
+    "id": "course_09",
+    "type": "course",
+    "code": "EC218",
+    "title": "Behavioral Economics",
+    "department": "Economics",
+    "instructor_id": "faculty_09",
+    "instructor": "Theo Chen",
+    "credits": 3,
+    "description": "An undergraduate course introducing behavioral economics concepts and methods."
+  },
+  {
+    "id": "course_10",
+    "type": "course",
+    "code": "HI219",
+    "title": "Digital Archives",
+    "department": "History",
+    "instructor_id": "faculty_10",
+    "instructor": "Zara Singh",
+    "credits": 4,
+    "description": "An undergraduate course introducing digital archives concepts and methods."
+  },
+  {
+    "id": "project_01",
+    "type": "project",
+    "name": "Campus Climate Observatory",
+    "lead_id": "faculty_08",
+    "lead": "Leila Morgan",
+    "department": "Physics",
+    "topic": "public policy",
+    "summary": "A university research project studying public policy through collaborative field and computational methods."
+  },
+  {
+    "id": "project_02",
+    "type": "project",
+    "name": "Open Genomics Atlas",
+    "lead_id": "faculty_10",
+    "lead": "Zara Singh",
+    "department": "History",
+    "topic": "medieval trade",
+    "summary": "A university research project studying medieval trade through collaborative field and computational methods."
+  },
+  {
+    "id": "project_03",
+    "type": "project",
+    "name": "Trustworthy Learning Lab",
+    "lead_id": "faculty_02",
+    "lead": "Noor Singh",
+    "department": "Biology",
+    "topic": "data systems",
+    "summary": "A university research project studying data systems through collaborative field and computational methods."
+  },
+  {
+    "id": "project_04",
+    "type": "project",
+    "name": "Urban Watershed Initiative",
+    "lead_id": "faculty_04",
+    "lead": "Mina Okafor",
+    "department": "Economics",
+    "topic": "genomics",
+    "summary": "A university research project studying genomics through collaborative field and computational methods."
+  },
+  {
+    "id": "project_05",
+    "type": "project",
+    "name": "Digital Heritage Commons",
+    "lead_id": "faculty_06",
+    "lead": "Priya Chen",
+    "department": "Computer Science",
+    "topic": "astronomy",
+    "summary": "A university research project studying astronomy through collaborative field and computational methods."
+  }
+]

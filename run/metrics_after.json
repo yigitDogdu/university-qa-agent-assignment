@@ -1,0 +1,7 @@
+{
+  "stage": "after",
+  "questions": 20,
+  "answer_accuracy": 0.9,
+  "average_tool_calls": 2.15,
+  "invalid_tool_request_percent": 11.627906976744185
+}

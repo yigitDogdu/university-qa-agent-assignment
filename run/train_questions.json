@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Who leads the Digital Heritage Commons project?",
+    "answer": "Priya Chen",
+    "target_id": "project_05",
+    "kind": "project"
+  },
+  {
+    "question": "Who leads the Urban Watershed Initiative project?",
+    "answer": "Mina Okafor",
+    "target_id": "project_04",
+    "kind": "project"
+  },
+  {
+    "question": "Who leads the Open Genomics Atlas project?",
+    "answer": "Zara Singh",
+    "target_id": "project_02",
+    "kind": "project"
+  },
+  {
+    "question": "What is the email address for Jordan Okafor?",
+    "answer": "jordan.okafor@northbridge.edu",
+    "target_id": "faculty_03",
+    "kind": "faculty"
+  },
+  {
+    "question": "Which department does the instructor of Behavioral Economics belong to?",
+    "answer": "Economics",
+    "target_id": "course_09",
+    "kind": "course"
+  },
+  {
+    "question": "Which department does the instructor of Quantum Materials belong to?",
+    "answer": "Physics",
+    "target_id": "course_03",
+    "kind": "course"
+  },
+  {
+    "question": "What is Noor Singh's research area?",
+    "answer": "ecology",
+    "target_id": "faculty_02",
+    "kind": "faculty"
+  },
+  {
+    "question": "Which department does the instructor of Public Policy belong to?",
+    "answer": "Economics",
+    "target_id": "course_04",
+    "kind": "course"
+  },
+  {
+    "question": "Who teaches Machine Learning?",
+    "answer": "Avery Chen",
+    "target_id": "course_01",
+    "kind": "course"
+  },
+  {
+    "question": "Which department does the instructor of Genomics belong to?",
+    "answer": "Biology",
+    "target_id": "course_07",
+    "kind": "course"
+  },
+  {
+    "question": "Who teaches Quantum Materials?",
+    "answer": "Jordan Okafor",
+    "target_id": "course_03",
+    "kind": "course"
+  },
+  {
+    "question": "Which department is Zara Singh in?",
+    "answer": "History",
+    "target_id": "faculty_10",
+    "kind": "faculty"
+  },
+  {
+    "question": "Which department is Sam Singh in?",
+    "answer": "Biology",
+    "target_id": "faculty_07",
+    "kind": "faculty"
+  },
+  {
+    "question": "Which department is Mina Okafor in?",
+    "answer": "Economics",
+    "target_id": "faculty_04",
+    "kind": "faculty"
+  },
+  {
+    "question": "Which department does the instructor of Data Systems belong to?",
+    "answer": "Computer Science",
+    "target_id": "course_06",
+    "kind": "course"
+  },
+  {
+    "question": "What is Leila Morgan's research area?",
+    "answer": "astronomy",
+    "target_id": "faculty_08",
+    "kind": "faculty"
+  },
+  {
+    "question": "Who teaches Medieval Trade?",
+    "answer": "Elias Kim",
+    "target_id": "course_05",
+    "kind": "course"
+  },
+  {
+    "question": "Which department does the instructor of Astronomy belong to?",
+    "answer": "Physics",
+    "target_id": "course_08",
+    "kind": "course"
+  },
+  {
+    "question": "Who leads the Trustworthy Learning Lab project?",
+    "answer": "Noor Singh",
+    "target_id": "project_03",
+    "kind": "project"
+  },
+  {
+    "question": "What is the email address for Theo Chen?",
+    "answer": "theo.chen@northbridge.edu",
+    "target_id": "faculty_09",
+    "kind": "faculty"
+  },
+  {
+    "question": "What is Elias Kim's research area?",
+    "answer": "medieval trade",
+    "target_id": "faculty_05",
+    "kind": "faculty"
+  },
+  {
+    "question": "What is the email address for Priya Chen?",
+    "answer": "priya.chen@northbridge.edu",
+    "target_id": "faculty_06",
+    "kind": "faculty"
+  },
+  {
+    "question": "Which department does the instructor of Machine Learning belong to?",
+    "answer": "Computer Science",
+    "target_id": "course_01",
+    "kind": "course"
+  },
+  {
+    "question": "Which department does the instructor of Digital Archives belong to?",
+    "answer": "History",
+    "target_id": "course_10",
+    "kind": "course"
+  },
+  {
+    "question": "Which department does the instructor of Medieval Trade belong to?",
+    "answer": "History",
+    "target_id": "course_05",
+    "kind": "course"
+  },
+  {
+    "question": "Which department is Avery Chen in?",
+    "answer": "Computer Science",
+    "target_id": "faculty_01",
+    "kind": "faculty"
+  },
+  {
+    "question": "Who leads the Campus Climate Observatory project?",
+    "answer": "Leila Morgan",
+    "target_id": "project_01",
+    "kind": "project"
+  },
+  {
+    "question": "Which department does the instructor of Ecology belong to?",
+    "answer": "Biology",
+    "target_id": "course_02",
+    "kind": "course"
+  },
+  {
+    "question": "Who teaches Public Policy?",
+    "answer": "Mina Okafor",
+    "target_id": "course_04",
+    "kind": "course"
+  },
+  {
+    "question": "Who teaches Ecology?",
+    "answer": "Noor Singh",
+    "target_id": "course_02",
+    "kind": "course"
+  }
+]

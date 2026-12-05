@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Which department offers Machine Learning?",
+    "answer": "Computer Science",
+    "target_id": "course_01",
+    "kind": "course"
+  },
+  {
+    "question": "Name the instructor for course BI211.",
+    "answer": "Noor Singh",
+    "target_id": "course_02",
+    "kind": "course"
+  },
+  {
+    "question": "How many credits does course PH212 carry?",
+    "answer": "3",
+    "target_id": "course_03",
+    "kind": "course"
+  },
+  {
+    "question": "What is the course code for Public Policy?",
+    "answer": "EC213",
+    "target_id": "course_04",
+    "kind": "course"
+  },
+  {
+    "question": "Which department offers Medieval Trade?",
+    "answer": "History",
+    "target_id": "course_05",
+    "kind": "course"
+  },
+  {
+    "question": "Name the instructor for course CO215.",
+    "answer": "Priya Chen",
+    "target_id": "course_06",
+    "kind": "course"
+  },
+  {
+    "question": "How many credits does course BI216 carry?",
+    "answer": "3",
+    "target_id": "course_07",
+    "kind": "course"
+  },
+  {
+    "question": "What is the course code for Astronomy?",
+    "answer": "PH217",
+    "target_id": "course_08",
+    "kind": "course"
+  },
+  {
+    "question": "Which department offers Behavioral Economics?",
+    "answer": "Economics",
+    "target_id": "course_09",
+    "kind": "course"
+  },
+  {
+    "question": "Name the instructor for course HI219.",
+    "answer": "Zara Singh",
+    "target_id": "course_10",
+    "kind": "course"
+  },
+  {
+    "question": "What is Avery Chen's title?",
+    "answer": "Assistant Professor",
+    "target_id": "faculty_01",
+    "kind": "faculty"
+  },
+  {
+    "question": "What is Noor Singh's department?",
+    "answer": "Biology",
+    "target_id": "faculty_02",
+    "kind": "faculty"
+  },
+  {
+    "question": "What is Jordan Okafor's research area?",
+    "answer": "quantum materials",
+    "target_id": "faculty_03",
+    "kind": "faculty"
+  },
+  {
+    "question": "What is Mina Okafor's email?",
+    "answer": "mina.okafor@northbridge.edu",
+    "target_id": "faculty_04",
+    "kind": "faculty"
+  },
+  {
+    "question": "What is Elias Kim's department?",
+    "answer": "History",
+    "target_id": "faculty_05",
+    "kind": "faculty"
+  },
+  {
+    "question": "Which department is responsible for Campus Climate Observatory?",
+    "answer": "Physics",
+    "target_id": "project_01",
+    "kind": "project"
+  },
+  {
+    "question": "Which department is responsible for Open Genomics Atlas?",
+    "answer": "History",
+    "target_id": "project_02",
+    "kind": "project"
+  },
+  {
+    "question": "Which department is responsible for Trustworthy Learning Lab?",
+    "answer": "Biology",
+    "target_id": "project_03",
+    "kind": "project"
+  },
+  {
+    "question": "Which department is responsible for Urban Watershed Initiative?",
+    "answer": "Economics",
+    "target_id": "project_04",
+    "kind": "project"
+  },
+  {
+    "question": "Which department is responsible for Digital Heritage Commons?",
+    "answer": "Computer Science",
+    "target_id": "project_05",
+    "kind": "project"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "stage": "before",
+  "questions": 20,
+  "answer_accuracy": 0.1,
+  "average_tool_calls": 1.0,
+  "invalid_tool_request_percent": 95.0
+}
